@@ -1,0 +1,18 @@
+# Source videos are large (often >10MB) — never committed, linked instead.
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Tool output (except the committed examples/)
+park_vision_out/
+
+# OS
+.DS_Store
